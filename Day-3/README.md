@@ -128,12 +128,16 @@ By default, Amazon S3 blocks all public access to new buckets and objects. When 
   <img src="Images/8.png" alt="Disable Block All Public Access" width="700">
 </a>
 
+<a href="Images/9.png" target="_blank">
+  <img src="Images/9.png" alt="Enable ACLs and Select Object Writer" width="700">
+</a>
+
 ### Step 3 – Enable ACLs Under Object Ownership
 1. Scroll to **Object Ownership** and click **Edit**.
 2. Select **ACLs enabled**, check **I acknowledge that ACLs will be restored**, choose **Object writer**, and click **Save changes**.
 
-<a href="Images/9.png" target="_blank">
-  <img src="Images/9.png" alt="Enable ACLs and Select Object Writer" width="700">
+<a href="Images/10.png" target="_blank">
+  <img src="Images/10.png" alt="Enable ACLs and Select Object Writer" width="700">
 </a>
 
 ### Step 4 – Grant Public List & Read Permissions via ACL
@@ -141,17 +145,15 @@ By default, Amazon S3 blocks all public access to new buckets and objects. When 
 2. In the **Everyone (public access)** row, check **List** (under Objects) and **Read** (under Bucket ACL).
 3. Check **I understand the effects of these changes on my objects and buckets** and click **Save changes**.
 
-<a href="Images/10.png" target="_blank">
-  <img src="Images/10.png" alt="Edit Access Control List for Public Access" width="700">
+<a href="Images/11.png" target="_blank">
+  <img src="Images/11.png" alt="Edit Access Control List for Public Access" width="700">
 </a>
 
 ### Step 5 – Verify Updated Bucket Permissions
 1. Return to the **Permissions** tab and verify the green confirmation banner (`Successfully edited access control list`).
 2. Confirm that **Block all public access** now displays **Off**.
 
-<a href="Images/11.png" target="_blank">
-  <img src="Images/11.png" alt="Verified Bucket Permissions Overview" width="700">
-</a>
+
 
 ### Learning Outcomes
 - Understood why newly uploaded S3 objects return an `AccessDenied` XML error by default.
